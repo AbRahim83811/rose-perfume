@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
-<title>Rose Perfume — ওমানের রাজকীয় আতর ও পারফিউম</title>
-<meta name="description" content="Amouage, Oman Luxury, Azha ও Ajmal-এর অরিজিনাল আতর ও পারফিউম — Rose Perfume">
+<title>HasibRoseperfume — ওমানের রাজকীয় আতর ও পারফিউম</title>
+<meta name="description" content="Amouage, Oman Luxury, Azha ও Ajmal-এর অরিজিনাল আতর ও পারফিউম — HasibRoseperfume">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Hind+Siliguri:wght@400;500;600;700&family=Marcellus&display=swap" rel="stylesheet">
@@ -289,7 +289,7 @@ footer a:hover{color:var(--gold2)}
         <a href="#order">কীভাবে অর্ডার করবেন</a>
       </div>
     </div>
-    <div class="credit">© 2026 Rose Perfume &nbsp;·&nbsp; Design &amp; Developed by <a href="https://www.facebook.com/profile.php?id=100012398738832" target="_blank" rel="noopener">Abdur Rahim</a></div>
+    <div class="credit">© 2026 HasibRoseperfume &nbsp;·&nbsp; Design &amp; Developed by <a href="https://www.facebook.com/profile.php?id=100012398738832" target="_blank" rel="noopener">Abdur Rahim</a></div>
   </div>
 </footer>
 
@@ -507,7 +507,7 @@ function renderBag(){
   items.forEach(function(i){if(i.p.price!=null)totals[i.p.cur]=(totals[i.p.cur]||0)+i.p.price*i.qty});
   var t=Object.keys(totals).map(function(c){return c+" "+totals[c].toFixed(2)}).join(" + ");
   document.getElementById("total").textContent=t||"—";
-  var lines=["আসসালামু আলাইকুম, Rose Perfume থেকে অর্ডার করতে চাই:",""];
+  var lines=["আসসালামু আলাইকুম, HasibRoseperfume থেকে অর্ডার করতে চাই:",""];
   items.forEach(function(i,n){lines.push((n+1)+". "+i.p.brand+" "+i.p.name+" ("+i.p.size+") × "+i.qty+" — "+priceText(i.p))});
   if(t)lines.push("","মোট (অফিসিয়াল স্টোর মূল্য): "+t);
   lines.push("","ডেলিভারিসহ চূড়ান্ত দাম জানাবেন, ইনশাআল্লাহ।");
