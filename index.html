@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Rose Perfume — ওমানের রাজকীয় আতর ও পারফিউম</title>
+<meta name="description" content="Amouage, Oman Luxury, Azha ও Ajmal-এর অরিজিনাল আতর ও পারফিউম — Rose Perfume">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Hind+Siliguri:wght@400;500;600;700&family=Marcellus&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#14201b; --muted:#5d6b63; --bg:#f7f3ea; --card:#fffdf8; --line:#e3d9c6;
+  --emerald:#0c2b22; --emerald2:#123a2d; --gold:#c19a3d; --gold2:#e6c877; --rose:#a63d50;
+  --shadow:0 18px 45px rgba(20,32,27,.13);
+}
+@media (prefers-color-scheme:dark){
+  :root{--ink:#f0ead9;--muted:#b9b3a0;--bg:#0d1512;--card:#16211c;--line:#2c3a33;--shadow:0 18px 45px rgba(0,0,0,.45)}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Hind Siliguri",system-ui,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button,input,select{min-height:40px;font:inherit}
+a{color:inherit}
+.wrap{width:min(1220px,92%);margin:auto}
+.topbar{background:#081d16;color:#e9d9ae;text-align:center;font-size:.86rem;padding:.45rem 1rem;letter-spacing:.02em}
+header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+.logo-mark{width:44px;height:44px;border:1px solid var(--gold);border-radius:50% 50% 50% 50%/62% 62% 38% 38%;display:grid;place-items:center;color:var(--rose);font-family:"Cormorant Garamond",serif;font-size:1.5rem;font-weight:700;background:var(--card)}
+.logo b{font-family:Marcellus,serif;font-weight:400;letter-spacing:.22em;font-size:1.02rem;display:block;line-height:1}
+.logo small{color:var(--gold);letter-spacing:.34em;font-size:.58rem;text-transform:uppercase}
+.navlinks{display:flex;gap:1.6rem;font-weight:600}
+.navlinks a{text-decoration:none;padding:.5rem 0}
+.navlinks a:hover{color:var(--rose)}
+.bagbtn{border:1px solid var(--gold);background:var(--emerald);color:#f3e5bd;border-radius:999px;padding:.55rem 1.05rem;cursor:pointer;font-weight:700}
+.bagbtn span{background:var(--gold);color:#231a05;border-radius:999px;padding:0 .45rem;margin-left:.35rem}
+/* HERO */
+.hero{background:
+  radial-gradient(900px 500px at 85% -10%,rgba(198,154,61,.35),transparent 60%),
+  radial-gradient(700px 500px at -10% 110%,rgba(166,61,80,.28),transparent 55%),
+  linear-gradient(135deg,#071a13,#0c2b22 55%,#173f30);color:#f5eeda;overflow:hidden;position:relative}
+.hero:before{content:"";position:absolute;inset:0;opacity:.14;background-image:repeating-linear-gradient(45deg,transparent 0 26px,rgba(230,200,119,.5) 26px 27px),repeating-linear-gradient(-45deg,transparent 0 26px,rgba(230,200,119,.5) 26px 27px);pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;padding:4.2rem 0 4.6rem}
+.eyebrow{color:var(--gold2);letter-spacing:.32em;text-transform:uppercase;font-size:.72rem;font-weight:700}
+.hero h1{font-family:"Cormorant Garamond",serif;font-size:clamp(3.2rem,8vw,6.4rem);line-height:.92;margin:.7rem 0 .4rem;font-weight:600}
+.hero h1 em{color:var(--gold2);font-style:italic}
+.hero .bn{font-size:clamp(1.25rem,2.6vw,1.7rem);font-weight:600;color:#fff}
+.hero p{color:#d8d2bd;max-width:34rem;font-size:1.05rem;line-height:1.75}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;text-decoration:none;border-radius:999px;padding:.85rem 1.6rem;font-weight:700;border:1px solid var(--gold);cursor:pointer}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#241a04}
+.btn-ghost{color:#f5eeda;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+.hero-stats{display:flex;gap:2.2rem;margin-top:2.4rem;flex-wrap:wrap}
+.hero-stats b{font-family:"Cormorant Garamond",serif;font-size:1.9rem;color:var(--gold2);display:block;line-height:1}
+.hero-stats span{font-size:.85rem;color:#cfc8ae}
+.hero-img{position:relative;justify-self:center;width:min(430px,88%)}
+.hero-img .arch{border-radius:999px 999px 18px 18px;overflow:hidden;border:1px solid rgba(230,200,119,.65);box-shadow:0 35px 80px rgba(0,0,0,.5);aspect-ratio:4/5}
+.hero-img img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-img:before{content:"";position:absolute;inset:-14px;border:1px solid rgba(230,200,119,.35);border-radius:999px 999px 24px 24px;pointer-events:none}
+.floatcard{position:absolute;left:-3.2rem;bottom:2rem;background:rgba(8,29,22,.92);border:1px solid rgba(230,200,119,.5);border-radius:14px;padding:.8rem 1.1rem;backdrop-filter:blur(8px)}
+.floatcard small{color:var(--gold2);letter-spacing:.2em;text-transform:uppercase;font-size:.62rem}
+.floatcard b{display:block;font-family:"Cormorant Garamond",serif;font-size:1.25rem}
+.floatcard span{color:#e6c877;font-weight:700}
+/* brands */
+.brands{border-bottom:1px solid var(--line);overflow:hidden;padding:1.1rem 0}
+.brands-track{display:flex;gap:3.5rem;width:max-content;animation:scroll 26s linear infinite;font-family:Marcellus,serif;letter-spacing:.28em;color:var(--muted);white-space:nowrap}
+@keyframes scroll{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.brands-track{animation:none}html{scroll-behavior:auto}}
+section{padding:4rem 0}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.sec-head h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4.5vw,3.1rem);margin:.3rem 0 0;line-height:1.05}
+.sec-head p{color:var(--muted);max-width:30rem;margin:0;line-height:1.7}
+.kicker{color:var(--rose);font-weight:700;letter-spacing:.24em;text-transform:uppercase;font-size:.7rem}
+/* rose trio */
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.trio article{position:relative;border-radius:20px;overflow:hidden;min-height:380px;display:flex;align-items:end;color:#fff;box-shadow:var(--shadow)}
+.trio img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.trio article:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(5,18,13,.88))}
+.trio .t{position:relative;z-index:1;padding:1.4rem}
+.trio small{color:var(--gold2);letter-spacing:.22em;text-transform:uppercase;font-size:.65rem;font-weight:700}
+.trio h3{font-family:"Cormorant Garamond",serif;font-size:1.9rem;margin:.25rem 0}
+.trio p{margin:0;color:#e8e2cf;font-size:.95rem;line-height:1.6}
+/* shop */
+.shop{background:color-mix(in srgb,var(--card) 55%,var(--bg));border-block:1px solid var(--line)}
+.controls{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:.5rem 1.1rem;cursor:pointer;font-weight:600}
+.chip.active{background:var(--emerald);color:#f3e5bd;border-color:var(--emerald)}
+.search{flex:1;min-width:180px;border:1px solid var(--line);border-radius:999px;padding:.55rem 1.1rem;background:var(--card);color:var(--ink)}
+.sort{border:1px solid var(--line);border-radius:999px;padding:.5rem .9rem;background:var(--card);color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card .ph{position:relative;aspect-ratio:1;background:#efe8d8;display:block}
+.card .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.badge{position:absolute;top:.7rem;left:.7rem;background:var(--rose);color:#fff;font-size:.68rem;font-weight:700;letter-spacing:.08em;padding:.28rem .65rem;border-radius:999px;z-index:1}
+.card .body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.3rem;flex:1}
+.card .brand{color:var(--gold);font-size:.68rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase}
+.card h3{font-family:"Cormorant Garamond",serif;font-size:1.45rem;margin:0;line-height:1.1}
+.card h3 a{text-decoration:none}
+.card .notes{color:var(--muted);font-size:.9rem;line-height:1.55;flex:1}
+.card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:.5rem}
+.price{font-weight:700;font-size:1.05rem}
+.price small{display:block;color:var(--muted);font-weight:400;font-size:.72rem}
+.size{color:var(--muted);font-size:.85rem}
+.add{margin-top:.8rem;width:100%;border:none;border-radius:12px;background:var(--emerald);color:#f3e5bd;font-weight:700;padding:.75rem;cursor:pointer}
+.add:hover{background:var(--emerald2)}
+.add.added{background:var(--rose);color:#fff}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:3rem 0}
+.note{color:var(--muted);font-size:.85rem;margin-top:1.2rem}
+/* story */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.story-grid img{width:100%;border-radius:22px;aspect-ratio:4/3;object-fit:cover;box-shadow:var(--shadow)}
+.story-grid h2{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4.5vw,3rem);margin:.3rem 0 1rem;line-height:1.1}
+.story-grid p{color:var(--muted);line-height:1.85}
+.ing{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem}
+.ing div{border-top:2px solid var(--gold);padding-top:.7rem}
+.ing b{font-family:"Cormorant Garamond",serif;font-size:1.25rem;display:block}
+.ing span{color:var(--muted);font-size:.88rem;line-height:1.55;display:block}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.6rem}
+.step .num{font-family:"Cormorant Garamond",serif;font-size:2.6rem;color:var(--gold);line-height:1}
+.step h3{margin:.6rem 0 .4rem}
+.step p{color:var(--muted);line-height:1.7;margin:0}
+/* footer */
+footer{background:#081d16;color:#d8d2bd;padding:3.5rem 0 2rem}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.5rem}
+footer h4{font-family:Marcellus,serif;letter-spacing:.2em;color:#f5eeda;margin:0 0 1rem;font-weight:400}
+footer a{color:#d8d2bd;text-decoration:none;display:block;padding:.32rem 0}
+footer a:hover{color:var(--gold2)}
+.foot p{line-height:1.75;color:#b9b3a0}
+.credit{border-top:1px solid rgba(230,200,119,.25);margin-top:2.5rem;padding-top:1.2rem;text-align:center;font-size:.85rem;color:#a99f83}
+.credit a{display:inline;color:var(--gold2);font-weight:600}
+/* drawer */
+.overlay{position:fixed;inset:0;background:rgba(5,15,11,.55);opacity:0;pointer-events:none;transition:.25s;z-index:60}
+.overlay.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100dvh;width:min(400px,92vw);background:var(--card);z-index:61;transform:translateX(105%);visibility:hidden;transition:transform .3s,visibility 0s .3s;display:flex;flex-direction:column;box-shadow:-20px 0 60px rgba(0,0,0,.3)}
+.drawer.open{transform:none;visibility:visible;transition:transform .3s}
+.drawer header{position:static;display:flex;justify-content:space-between;align-items:center;padding:1.1rem 1.3rem;border-bottom:1px solid var(--line);background:none;backdrop-filter:none}
+.drawer h3{font-family:"Cormorant Garamond",serif;font-size:1.6rem;margin:0}
+.x{border:1px solid var(--line);background:none;color:var(--ink);width:40px;border-radius:50%;cursor:pointer;font-size:1.1rem}
+.items{flex:1;overflow:auto;padding:1rem 1.3rem;display:flex;flex-direction:column;gap:1rem}
+.item{display:flex;gap:.9rem;align-items:center}
+.item img{width:62px;height:62px;object-fit:cover;border-radius:12px}
+.item b{font-family:"Cormorant Garamond",serif;font-size:1.1rem;display:block;line-height:1.15}
+.item small{color:var(--muted)}
+.qty{display:flex;align-items:center;gap:.45rem;margin-left:auto}
+.qty button{width:34px;min-height:34px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer}
+.drawer footer{position:static;background:none;color:var(--ink);padding:1.2rem 1.3rem calc(1.2rem + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));border-top:1px solid var(--line)}
+.total{display:flex;justify-content:space-between;font-weight:700;margin-bottom:.9rem}
+.wa{display:block;text-align:center;background:#1faa55;color:#fff;text-decoration:none;font-weight:700;border-radius:14px;padding:.95rem}
+.toast{position:fixed;left:50%;bottom:calc(1.2rem + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,80px);background:var(--emerald);color:#f3e5bd;padding:.8rem 1.4rem;border-radius:999px;z-index:70;transition:.3s;box-shadow:var(--shadow);font-weight:600;max-width:92vw;text-align:center}
+.toast.show{transform:translate(-50%,0)}
+@media(max-width:980px){.grid{grid-template-columns:repeat(3,1fr)}.navlinks{display:none}}
+@media(max-width:760px){
+  .hero-grid{grid-template-columns:1fr;padding:2.8rem 0 3.2rem;gap:2.2rem}
+  .floatcard{left:.6rem}
+  .trio,.steps,.story-grid,.foot{grid-template-columns:1fr}
+  .trio article{min-height:300px}
+  .grid{grid-template-columns:repeat(2,1fr);gap:.8rem}
+  .card .body{padding:.85rem}
+  section{padding:2.8rem 0}
+}
+@media(max-width:430px){.grid{grid-template-columns:1fr 1fr}.card h3{font-size:1.2rem}.price{font-size:.95rem}.hero-stats{gap:1.3rem}}
+</style>
+</head>
+<body>
+<div class="topbar">ওমানের অরিজিনাল আতর ও পারফিউম &nbsp;·&nbsp; অর্ডার করতে WhatsApp করুন: 01977-783811</div>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#"><span class="logo-mark">R</span><span><b>ROSE</b><small>Perfume</small></span></a>
+    <nav class="navlinks">
+      <a href="#rose">রোজ কালেকশন</a><a href="#shop">সব প্রোডাক্ট</a><a href="#story">ওমানের গল্প</a><a href="#order">অর্ডার</a>
+    </nav>
+    <button class="bagbtn" id="openBag" type="button">ব্যাগ<span id="bagCount">0</span></button>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Oman · Muscat · Luxury Attar</div>
+      <h1>Rose <em>Perfume</em></h1>
+      <div class="bn">ওমানের রাজকীয় আতর, এখন আপনার হাতের কাছে</div>
+      <p>বিশ্ববিখ্যাত Amouage, Oman Luxury, Azha ও Ajmal-এর অরিজিনাল আতর ও পারফিউম এক জায়গায়। দোফারের লোবান, জাবাল আখদারের গোলাপ আর খাঁটি উদ — প্রতিটি বোতলে ওমানের ঐতিহ্য।</p>
+      <div class="cta">
+        <a class="btn btn-gold" href="#shop">কালেকশন দেখুন</a>
+        <a class="btn btn-ghost" href="https://wa.me/8801977783811?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20Rose%20Perfume%20%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87%20%E0%A6%86%E0%A6%A4%E0%A6%B0%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener">WhatsApp-এ অর্ডার</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>4</b><span>বিশ্বসেরা ব্র্যান্ড</span></div>
+        <div><b>11</b><span>নির্বাচিত প্রোডাক্ট</span></div>
+        <div><b>1983</b><span>Amouage-এর যাত্রা শুরু</span></div>
+      </div>
+    </div>
+    <div class="hero-img">
+      <div class="arch"><img src="assets/amouage-guidance.jpg" alt="Amouage Guidance পারফিউমের বোতল"></div>
+      <div class="floatcard"><small>সবচেয়ে জনপ্রিয়</small><b>Amouage Guidance</b><span>OMR 140 · 100ml</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="brands" aria-hidden="true"><div class="brands-track" id="brandTrack"></div></div>
+
+<section id="rose">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="kicker">Rose Collection</div><h2>গোলাপের তিনটি রূপ</h2></div>
+      <p>যাঁরা গোলাপের ঘ্রাণ ভালোবাসেন, তাঁদের জন্য আমাদের বিশেষ সংগ্রহ — হালকা মাস্ক থেকে গভীর রাজকীয় আতর পর্যন্ত।</p>
+    </div>
+    <div class="trio">
+      <article><img src="assets/ajmal-rose-gold.jpg" alt="Ajmal Rose Gold আতর"><div class="t"><small>Ajmal · 5ml Attar</small><h3>Rose Gold</h3><p>তাজা গোলাপের পাপড়ি, কমলা ফুল আর উষ্ণ মাস্ক — অ্যালকোহল-মুক্ত খাঁটি আতর।</p></div></article>
+      <article><img src="assets/azha-attar-al-rooh.jpg" alt="Azha Attar Al Rooh"><div class="t"><small>Azha · Oman</small><h3>Attar Al Rooh</h3><p>রুহের মতোই গভীর ও প্রশান্ত — ওমানের Azha-এর বিখ্যাত কনসেনট্রেটেড আতর।</p></div></article>
+      <article><img src="assets/ajmal-musk-rose.jpg" alt="Ajmal Musk Rose পারফিউম অয়েল"><div class="t"><small>Ajmal · 12gm Oil</small><h3>Musk Rose</h3><p>গোলাপ আর সাদা মাস্কের নরম, দীর্ঘস্থায়ী ঘ্রাণ — সারাদিনের জন্য পারফেক্ট।</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="shop" id="shop">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="kicker">The Collection</div><h2>সব প্রোডাক্ট</h2></div>
+      <p>পছন্দের আতরটি ব্যাগে যোগ করুন, তারপর এক ক্লিকে WhatsApp-এ অর্ডার পাঠিয়ে দিন।</p>
+    </div>
+    <div class="controls" id="chips"></div>
+    <div class="controls">
+      <input class="search" id="search" type="search" placeholder="প্রোডাক্ট খুঁজুন… যেমন: Guidance, উদ, গোলাপ" aria-label="প্রোডাক্ট খুঁজুন">
+      <select class="sort" id="sort" aria-label="সাজান">
+        <option value="featured">জনপ্রিয়তা অনুযায়ী</option>
+        <option value="low">দাম: কম থেকে বেশি</option>
+        <option value="high">দাম: বেশি থেকে কম</option>
+      </select>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="note">দামগুলো ব্র্যান্ডের অফিসিয়াল স্টোরের মূল্য (১৭ ডিসেম্বর ২০২৬ অনুযায়ী)। বাংলাদেশে ডেলিভারিসহ চূড়ান্ত দাম অর্ডারের সময় WhatsApp-এ নিশ্চিত করা হবে।</p>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap story-grid">
+    <img src="assets/oman-oud-aquilaria.jpg" alt="Oman Luxury Oud Aquilaria পারফিউম">
+    <div>
+      <div class="kicker">From Oman</div>
+      <h2>ওমান — আতরের রাজধানী</h2>
+      <p>১৯৮৩ সালে মাস্কাটে সুলতান কাবুসের ইচ্ছায় যাত্রা শুরু করে Amouage, যাকে বলা হয় “রাজাদের উপহার”। সেই ঐতিহ্য ধরে রেখেছে Oman Luxury ও Azha-এর মতো ওমানি হাউসগুলো — যেখানে প্রতিটি ঘ্রাণের পেছনে আছে দোফারের লোবান আর পাহাড়ি গোলাপের গল্প।</p>
+      <div class="ing">
+        <div><b>লোবান</b><span>দোফারের বিখ্যাত ফ্র্যাংকিনসেন্স — ওমানি আতরের প্রাণ</span></div>
+        <div><b>পাহাড়ি গোলাপ</b><span>জাবাল আখদারের রক রোজ — মিষ্টি ও রাজকীয়</span></div>
+        <div><b>খাঁটি উদ</b><span>গভীর, উষ্ণ ও দীর্ঘস্থায়ী আগরকাঠের ঘ্রাণ</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="order" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><div><div class="kicker">How to Order</div><h2>অর্ডার করা খুবই সহজ</h2></div></div>
+    <div class="steps">
+      <div class="step"><div class="num">১</div><h3>পছন্দ করুন</h3><p>কালেকশন থেকে পছন্দের আতরটি “ব্যাগে যোগ করুন” বোতামে ক্লিক করে ব্যাগে রাখুন।</p></div>
+      <div class="step"><div class="num">২</div><h3>WhatsApp-এ পাঠান</h3><p>ব্যাগ খুলে “WhatsApp-এ অর্ডার পাঠান” চাপলেই আপনার অর্ডারের তালিকা সরাসরি আমাদের কাছে পৌঁছে যাবে।</p></div>
+      <div class="step"><div class="num">৩</div><h3>নিশ্চিত করুন</h3><p>দাম ও ডেলিভারি নিশ্চিত করে আমরা জানিয়ে দেব, ইনশাআল্লাহ। কোনো প্রশ্ন থাকলে সরাসরি মেসেজ করুন।</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <h4>ROSE PERFUME</h4>
+        <p>ওমানের সেরা আতর হাউসগুলোর অরিজিনাল প্রোডাক্ট নিয়ে আমাদের ছোট্ট সংগ্রহ — Amouage, Oman Luxury, Azha ও Ajmal।</p>
+      </div>
+      <div>
+        <h4>ব্র্যান্ড</h4>
+        <a href="#shop" data-brand-link="Amouage">Amouage</a>
+        <a href="#shop" data-brand-link="Oman Luxury">Oman Luxury</a>
+        <a href="#shop" data-brand-link="Azha">Azha Perfumes</a>
+        <a href="#shop" data-brand-link="Ajmal">Ajmal</a>
+      </div>
+      <div>
+        <h4>যোগাযোগ</h4>
+        <a href="https://wa.me/8801977783811" target="_blank" rel="noopener">WhatsApp: 01977-783811</a>
+        <a href="tel:+8801977783811">কল করুন: 01977-783811</a>
+        <a href="#rose">রোজ কালেকশন</a>
+        <a href="#order">কীভাবে অর্ডার করবেন</a>
+      </div>
+    </div>
+    <div class="credit">© 2026 Rose Perfume &nbsp;·&nbsp; Design &amp; Developed by <a href="https://www.facebook.com/profile.php?id=100012398738832" target="_blank" rel="noopener">Abdur Rahim</a></div>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="আপনার ব্যাগ">
+  <header><h3>আপনার ব্যাগ</h3><button class="x" id="closeBag" type="button" aria-label="বন্ধ করুন">✕</button></header>
+  <div class="items" id="items"></div>
+  <footer>
+    <div class="total"><span>মোট (অফিসিয়াল স্টোর মূল্য)</span><span id="total">—</span></div>
+    <a class="wa" id="waOrder" href="#" target="_blank" rel="noopener">WhatsApp-এ অর্ডার পাঠান</a>
+  </footer>
+</aside>
+<div class="toast" id="toast"></div>
+
+<script>
+/* Muse shopping: opens a product's details in the Muse app showing this page.
+   Keep this file unchanged; /opt/muse/assets/artifacts/references/product-cards.md
+   describes its API. Where no Muse app can open the details (a plain browser,
+   a shared copy), product links open the merchant page. */
+(function () {
+  "use strict";
+  if (window.museShopping) return;
+
+  var MAX_PRODUCT_JSON_LENGTH = 16384;
+  var webHostOpensProducts = false;
+  var boundProducts = new WeakMap();
+
+  // The web app announces what it handles once the page loads, so a page in
+  // any other frame never posts a request nobody will answer.
+  if (window.parent !== window) {
+    window.addEventListener("message", function (event) {
+      if (event.source !== window.parent) return;
+      var data = event.data;
+      if (!data || data.type !== "hatch:space:capabilities" || data.version !== 1) return;
+      webHostOpensProducts =
+        Array.isArray(data.capabilities) && data.capabilities.indexOf("open_product") !== -1;
+    });
+  }
+
+  function iosHandler() {
+    var webkit = window.webkit;
+    return (webkit && webkit.messageHandlers && webkit.messageHandlers.hatchSpacesShoppingKit) || null;
+  }
+
+  function androidBridge() {
+    var bridge = window._fwaSpacesShoppingKit;
+    return bridge && typeof bridge.openProduct === "function" ? bridge : null;
+  }
+
+  function canOpenProduct() {
+    return iosHandler() !== null || androidBridge() !== null || webHostOpensProducts;
+  }
+
+  function productJson(product) {
+    if (!product || typeof product !== "object") return null;
+    if (typeof product.name !== "string" || typeof product.url !== "string") return null;
+    if (!/^https?:\/\//i.test(product.url)) return null;
+    // Clients decode the record as a widget card, which needs absolute links.
+    if (product.image_url != null && product.image_url !== "" &&
+        !(typeof product.image_url === "string" && /^https?:\/\//i.test(product.image_url))) {
+      return null;
+    }
+    var json = JSON.stringify(product);
+    return json.length <= MAX_PRODUCT_JSON_LENGTH ? json : null;
+  }
+
+  function openProduct(product) {
+    var json = productJson(product);
+    if (json === null) {
+      return Promise.reject(new DOMException("Not a product card", "DataError"));
+    }
+    var handler = iosHandler();
+    if (handler !== null) {
+      return Promise.resolve(
+        handler.postMessage({ action: "open_product", product: JSON.parse(json) })
+      ).then(function () {});
+    }
+    var bridge = androidBridge();
+    if (bridge !== null) {
+      var result;
+      try {
+        result = bridge.openProduct(String(window.__fbAndroidBridgeAuthToken || ""), json);
+      } catch (error) {
+        result = null;
+      }
+      return result === "ok"
+        ? Promise.resolve()
+        : Promise.reject(new DOMException("Muse could not open the product", "AbortError"));
+    }
+    if (webHostOpensProducts) {
+      window.parent.postMessage(
+        { type: "hatch:space:open-product", version: 1, product: JSON.parse(json) },
+        "*"
+      );
+      return Promise.resolve();
+    }
+    return Promise.reject(new DOMException("No Muse app can open products here", "NotSupportedError"));
+  }
+
+  function bindProduct(element, product) {
+    boundProducts.set(element, product);
+  }
+
+  function boundProductFor(target) {
+    for (var node = target; node && node !== document; node = node.parentNode) {
+      if (boundProducts.has(node)) return { element: node, product: boundProducts.get(node) };
+    }
+    return null;
+  }
+
+  document.addEventListener("click", function (event) {
+    if (event.defaultPrevented || event.button !== 0) return;
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var bound = boundProductFor(event.target);
+    if (bound === null || !canOpenProduct()) return;
+    event.preventDefault();
+    openProduct(bound.product).catch(function () {
+      window.open(bound.product.url, "_blank", "noopener");
+    });
+  });
+
+  Object.defineProperty(window, "museShopping", {
+    value: Object.freeze({
+      get canOpenProduct() {
+        return canOpenProduct();
+      },
+      openProduct: openProduct,
+      bindProduct: bindProduct
+    })
+  });
+})();
+
+</script>
+<script>
+var WA = "8801977783811";
+var PRODUCTS = [
+ {id:"guidance",brand:"Amouage",name:"Guidance",bn:"গাইড্যান্স",img:"assets/amouage-guidance.jpg",size:"100ml · EDP",price:140,cur:"OMR",badge:"সবচেয়ে জনপ্রিয়",tags:["rose","গোলাপ"],notes:"নাশপাতি ও হ্যাজেলনাটের পর গোলাপ, লোবান ও অ্যাম্বারগ্রিস — Amouage-এর আধুনিক মাস্টারপিস।",url:"https://watchespedia.com/oman-national-day-gifts/",remote:"https://oss.sazito.com/apiuploads/radplast1/uploads/image/rootimage/5627/fa8eb1d90147b23d60ac3bc77da30920.jpg?w=800&h=800"},
+ {id:"interlude",brand:"Amouage",name:"Interlude Man",bn:"ইন্টারলুড ম্যান",img:"assets/amouage-interlude.jpg",size:"100ml · EDP",price:140,cur:"OMR",badge:"",tags:["oud","উদ"],notes:"“ব্লু বিস্ট” নামে বিখ্যাত — ধোঁয়াটে লোবান, উদ ও মশলার শক্তিশালী, দীর্ঘস্থায়ী ঘ্রাণ।",url:"https://watchespedia.com/oman-national-day-gifts/",remote:"https://www.cyranoshop.com.tw/upload/images/AutoZone/bb543606-8f6b-4018-9853-d237786826e2.jpg"},
+ {id:"reflection",brand:"Amouage",name:"Reflection Man",bn:"রিফ্লেকশন ম্যান",img:"assets/amouage-reflection.jpg",size:"100ml · EDP",price:395,cur:"USD",badge:"",tags:[],notes:"নেরোলি, জুঁই ও চন্দনের পরিষ্কার, মার্জিত ঘ্রাণ — অফিস ও প্রতিদিনের জন্য সেরা।",url:"https://www.saksfifthavenue.com/product/Amouage-Reflection-Man-Eau-de-Parfum-0400017904252.html",remote:"https://www.myperfumeshop.ca/cdn/shop/files/CopyofCopy2-2025-09-09T173750.413_1400x.jpg"},
+ {id:"royal-incense",brand:"Oman Luxury",name:"Royal Incense",bn:"রয়্যাল ইনসেন্স",img:"assets/oman-royal-incense.jpg",size:"100ml · EDP",price:67,cur:"OMR",badge:"ওমানি সিগনেচার",tags:[],notes:"খাঁটি ওমানি লোবানের ঘ্রাণ — গোলাপি মরিচ, মধু, অ্যাম্বার ও চামড়ার উষ্ণ ছোঁয়া।",url:"https://omanluxury.store/en/collections/main-collection",remote:"https://tuxedo.no/cdn/shop/products/Oman-luxury-1.png?v=1652746308&width=1206"},
+ {id:"oud-aquilaria",brand:"Oman Luxury",name:"Oud Aquilaria",bn:"উদ আকুইলারিয়া",img:"assets/oman-oud-aquilaria.jpg",size:"100ml · EDP",price:67,cur:"OMR",badge:"",tags:["oud","উদ","rose","গোলাপ"],notes:"দামেস্ক গোলাপের নিচে গভীর আগরকাঠ — প্রথম খাঁটি উদ হিসেবে অসাধারণ।",url:"https://omanluxury.store/en/collections/main-collection",remote:"https://cdn.salla.sa/DGzOVD/f7efaea0-c909-4d05-83ae-dadc48333b45-1000x1000-6I9eo39L7vOAjQ9RMPUe9Kb3Dc25XzcikMakdRsh.jpg"},
+ {id:"caden",brand:"Oman Luxury",name:"Caden",bn:"ক্যাডেন",img:"assets/oman-caden.jpg",size:"100ml · EDP",price:75,cur:"OMR",badge:"নতুন",tags:[],notes:"ওমানি কফি, জাফরান ও ভ্যানিলার মিষ্টি উষ্ণতা — আতিথেয়তার ঘ্রাণ।",url:"https://omanluxury.store/en/collections/main-collection",remote:"https://essenza-nobile.de/media/image/product/365984/lg/omanluxury-main-collection-caden.jpg"},
+ {id:"al-rooh",brand:"Azha",name:"Attar Al Rooh",bn:"আতর আল রুহ",img:"assets/azha-attar-al-rooh.jpg",size:"কনসেনট্রেটেড আতর",price:8.5,cur:"OMR",badge:"রোজ কালেকশন",tags:["rose","গোলাপ"],notes:"Azha-এর বিখ্যাত আতর — গভীর, প্রশান্ত ও দীর্ঘস্থায়ী ঘ্রাণ, ছোট বোতলে বড় অনুভূতি।",url:"https://om.azhaperfumes.com/products/attar-al-rooh",remote:null},
+ {id:"al-noor",brand:"Azha",name:"Attar Al Noor",bn:"আতর আল নূর",img:"assets/azha-al-noor.jpg",size:"10ml · কনসেনট্রেটেড",price:4.25,cur:"OMR",badge:"বেস্ট সেলার",tags:[],notes:"বার্গামট, জুঁই ও সিডারউডের উজ্জ্বল ঘ্রাণ — নারী-পুরুষ সবার জন্য।",url:"https://om.azhaperfumes.com/products/attar-al-noor-perfume",remote:"https://f.nooncdn.com/p/pzsku/ZC0E6C428B8431DEA87FBZ/45/_/1716446168/5b5f0a63-6afe-4440-bd97-bd5e67e00a87.jpg?width=800"},
+ {id:"royal-musk",brand:"Azha",name:"Attar Royal Musk",bn:"আতর রয়্যাল মাস্ক",img:"assets/azha-royal-musk.jpg",size:"10ml · কনসেনট্রেটেড",price:4.25,cur:"OMR",badge:"",tags:["musk","মাস্ক"],notes:"নরম, পরিষ্কার ও রাজকীয় মাস্ক — প্রতিদিনের ব্যবহারে আরামদায়ক।",url:"https://om.azhaperfumes.com/products/attar-royal-musk",remote:"https://perfumeplanet.com.pa/cdn/shop/files/FP-40-ATTAR-ROYAL-MUSK-10ml-1.jpg?v=1696882223&width=533"},
+ {id:"rose-gold",brand:"Ajmal",name:"Rose Gold",bn:"রোজ গোল্ড",img:"assets/ajmal-rose-gold.jpg",size:"5ml · অ্যালকোহল-মুক্ত আতর",price:null,cur:"",badge:"রোজ কালেকশন",tags:["rose","গোলাপ"],notes:"জীবন্ত গোলাপের পাপড়ি, কমলা ফুল ও উষ্ণ মাস্ক — Ajmal Gold সিরিজের রত্ন।",url:"https://in.ajmal.com/blogs/news/your-aura-deserves-the-ajmal-gold-series",remote:null},
+ {id:"musk-rose",brand:"Ajmal",name:"Musk Rose",bn:"মাস্ক রোজ",img:"assets/ajmal-musk-rose.jpg",size:"12gm · পারফিউম অয়েল",price:39.69,cur:"AED",badge:"রোজ কালেকশন",tags:["rose","গোলাপ","musk","মাস্ক"],notes:"গোলাপ, জুঁই ও সিল্কি মাস্কের মিশেল — ত্বকে ১২ ঘণ্টা পর্যন্ত স্থায়ী।",url:"https://en-ae.ajmal.com/musk-rose",remote:null}
+];
+var state={brand:"সব",q:"",sort:"featured",bag:{}};
+var grid=document.getElementById("grid"),chipsEl=document.getElementById("chips");
+var brands=["সব","Amouage","Oman Luxury","Azha","Ajmal","গোলাপ"];
+document.getElementById("brandTrack").innerHTML=Array(2).fill(["AMOUAGE","OMAN LUXURY","AZHA PERFUMES","AJMAL","ROSE PERFUME"].map(function(b){return "<span>"+b+" ✦</span>"}).join("")).join("");
+function priceText(p){return p.price==null?"দাম জানতে মেসেজ করুন":p.cur+" "+p.price.toFixed(p.price%1?2:0)}
+function renderChips(){
+  chipsEl.innerHTML=brands.map(function(b){return '<button type="button" class="chip'+(state.brand===b?" active":"")+'" data-brand="'+b+'">'+b+'</button>'}).join("");
+  chipsEl.querySelectorAll(".chip").forEach(function(c){c.onclick=function(){state.brand=c.dataset.brand;render()}});
+}
+function visible(){
+  var list=PRODUCTS.filter(function(p){
+    var okB=state.brand==="সব"||p.brand===state.brand||(state.brand==="গোলাপ"&&p.tags.indexOf("rose")>-1);
+    var q=state.q.trim().toLowerCase();
+    var okQ=!q||(p.name+" "+p.bn+" "+p.brand+" "+p.notes+" "+p.tags.join(" ")).toLowerCase().indexOf(q)>-1;
+    return okB&&okQ;
+  });
+  if(state.sort==="low")list.sort(function(a,b){return (a.price==null?1e9:a.price)-(b.price==null?1e9:b.price)});
+  if(state.sort==="high")list.sort(function(a,b){return (b.price==null?-1:b.price)-(a.price==null?-1:a.price)});
+  return list;
+}
+function render(){
+  renderChips();
+  var list=visible();
+  grid.innerHTML=list.length?list.map(function(p){
+    var inBag=state.bag[p.id];
+    return '<article class="card">'
+      +'<a class="ph" href="'+p.url+'" target="_blank" rel="noopener" data-bind="'+p.id+'">'
+      +(p.badge?'<span class="badge">'+p.badge+'</span>':"")
+      +'<img src="'+p.img+'" alt="'+p.brand+" "+p.name+'" loading="lazy"></a>'
+      +'<div class="body"><span class="brand">'+p.brand+'</span>'
+      +'<h3><a href="'+p.url+'" target="_blank" rel="noopener" data-bind="'+p.id+'">'+p.name+'</a></h3>'
+      +'<div class="notes">'+p.notes+'</div>'
+      +'<div class="meta"><span class="price">'+priceText(p)+(p.price!=null?'<small>অফিসিয়াল স্টোর মূল্য</small>':"")+'</span><span class="size">'+p.size+'</span></div>'
+      +'<button type="button" class="add'+(inBag?" added":"")+'" data-add="'+p.id+'">'+(inBag?"✓ ব্যাগে আছে ("+inBag+") — আরও যোগ করুন":"ব্যাগে যোগ করুন")+'</button>'
+      +'</div></article>';
+  }).join(""):'<div class="empty">দুঃখিত, এই খোঁজে কোনো প্রোডাক্ট পাওয়া যায়নি। অন্য নামে খুঁজে দেখুন।</div>';
+  grid.querySelectorAll("[data-add]").forEach(function(b){b.onclick=function(){addToBag(b.dataset.add)}});
+  if(window.museShopping){
+    grid.querySelectorAll("[data-bind]").forEach(function(el){
+      var p=PRODUCTS.filter(function(x){return x.id===el.dataset.bind})[0];
+      var rec={type:"browser",citation_id:"rose-"+p.id,url:p.url,name:p.brand+" "+p.name,image_url:p.remote,brand:p.brand};
+      if(p.price!=null){rec.price=priceText(p);rec.currency=p.cur}
+      window.museShopping.bindProduct(el,rec);
+    });
+  }
+  renderBag();
+}
+function toast(msg){var t=document.getElementById("toast");t.textContent=msg;t.classList.add("show");setTimeout(function(){t.classList.remove("show")},2200)}
+function addToBag(id){
+  state.bag[id]=(state.bag[id]||0)+1;
+  var p=PRODUCTS.filter(function(x){return x.id===id})[0];
+  toast(p.brand+" "+p.name+" ব্যাগে যোগ হয়েছে ✓");
+  render();
+}
+function bagItems(){return Object.keys(state.bag).map(function(id){return{p:PRODUCTS.filter(function(x){return x.id===id})[0],qty:state.bag[id]}})}
+function renderBag(){
+  var items=bagItems(),count=items.reduce(function(s,i){return s+i.qty},0);
+  document.getElementById("bagCount").textContent=count;
+  var box=document.getElementById("items");
+  box.innerHTML=items.length?items.map(function(i){
+    return '<div class="item"><img src="'+i.p.img+'" alt=""><div><b>'+i.p.brand+" "+i.p.name+'</b><small>'+i.p.size+" · "+priceText(i.p)+'</small></div>'
+      +'<div class="qty"><button type="button" data-dec="'+i.p.id+'" aria-label="কমান">−</button><span>'+i.qty+'</span><button type="button" data-inc="'+i.p.id+'" aria-label="বাড়ান">+</button></div></div>';
+  }).join(""):'<p style="color:var(--muted);text-align:center;padding:2rem 0">ব্যাগ এখনো খালি।<br>পছন্দের আতরটি যোগ করুন।</p>';
+  box.querySelectorAll("[data-inc]").forEach(function(b){b.onclick=function(){state.bag[b.dataset.inc]++;render()}});
+  box.querySelectorAll("[data-dec]").forEach(function(b){b.onclick=function(){var id=b.dataset.dec;state.bag[id]--;if(state.bag[id]<=0)delete state.bag[id];render()}});
+  var totals={};
+  items.forEach(function(i){if(i.p.price!=null)totals[i.p.cur]=(totals[i.p.cur]||0)+i.p.price*i.qty});
+  var t=Object.keys(totals).map(function(c){return c+" "+totals[c].toFixed(2)}).join(" + ");
+  document.getElementById("total").textContent=t||"—";
+  var lines=["আসসালামু আলাইকুম, Rose Perfume থেকে অর্ডার করতে চাই:",""];
+  items.forEach(function(i,n){lines.push((n+1)+". "+i.p.brand+" "+i.p.name+" ("+i.p.size+") × "+i.qty+" — "+priceText(i.p))});
+  if(t)lines.push("","মোট (অফিসিয়াল স্টোর মূল্য): "+t);
+  lines.push("","ডেলিভারিসহ চূড়ান্ত দাম জানাবেন, ইনশাআল্লাহ।");
+  document.getElementById("waOrder").href="https://wa.me/"+WA+"?text="+encodeURIComponent(lines.join("\n"));
+}
+var drawer=document.getElementById("drawer"),overlay=document.getElementById("overlay");
+function setBag(open){drawer.classList.toggle("open",open);overlay.classList.toggle("open",open)}
+document.getElementById("openBag").onclick=function(){setBag(true)};
+document.getElementById("closeBag").onclick=function(){setBag(false)};
+overlay.onclick=function(){setBag(false)};
+document.getElementById("search").oninput=function(e){state.q=e.target.value;render()};
+document.getElementById("sort").onchange=function(e){state.sort=e.target.value;render()};
+document.querySelectorAll("[data-brand-link]").forEach(function(a){a.onclick=function(){state.brand=a.dataset.brandLink;render()}});
+render();
+</script>
+</body>
+</html>
