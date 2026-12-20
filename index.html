@@ -185,14 +185,122 @@ footer a:hover{color:var(--gold2)}
 .faq summary{cursor:pointer;font-weight:700;color:#14532d}.faq p{color:#5c5142;margin:.6rem 0 0}
 @media(max-width:760px){.trust,.brandtiles{grid-template-columns:repeat(2,1fr)}}
 
+/* ===== Light cream + yellow theme (20 Dec 2026, sample-inspired) ===== */
+:root{--ink:#211c10;--muted:#756a55;--bg:#fff9ec;--card:#ffffff;--line:#f0dfba;--emerald:#211c10;--emerald2:#3a331f;--gold:#e9b90f;--gold2:#ffd84d;--rose:#b8860b;--shadow:0 14px 36px rgba(120,90,10,.14)}
+@media (prefers-color-scheme:dark){:root{--ink:#211c10;--muted:#756a55;--bg:#fff9ec;--card:#ffffff;--line:#f0dfba;--shadow:0 14px 36px rgba(120,90,10,.14)}}
+body{background:var(--bg)}
+.topbar{background:#f6c90e;color:#211c10;font-weight:700}
+header{background:rgba(255,249,236,.94)}
+.logo-mark{border-color:#f0dfba;background:#fff3d6;color:#b8860b}
+.logo small{color:#b8860b}
+.navlinks a:hover{color:#b8860b}
+.iconbtn{position:relative;width:46px;height:46px;min-height:46px;border:none;border-radius:50%;background:#fbeed3;color:#211c10;display:grid;place-items:center;cursor:pointer;text-decoration:none;flex:none}
+.iconbtn:hover{background:#f6c90e}
+.iconbtn svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.iconbtn .count{position:absolute;top:-3px;inset-inline-end:-3px;background:#211c10;color:#ffd84d;border-radius:999px;min-width:20px;height:20px;display:grid;place-items:center;font-size:.72rem;font-weight:800;padding:0 .3rem}
+.headicons{display:flex;gap:.55rem;align-items:center}
+.langbtn{border-color:#e9c766;background:#fff;color:#211c10}
+.menupanel{display:none;border-top:1px solid var(--line);background:#fffdf6;padding:.6rem 0}
+.menupanel.open{display:block}
+.menupanel .wrap{display:flex;gap:.5rem;flex-wrap:wrap}
+.menupanel a{text-decoration:none;font-weight:700;background:#fbeed3;border-radius:999px;padding:.55rem 1.1rem}
+.menupanel a:hover{background:#f6c90e}
+.searchbar{display:flex;align-items:stretch;background:#fdf1dc;border:1px solid #f0dfba;border-radius:999px;overflow:hidden;margin:1rem auto .2rem;max-width:760px}
+.searchbar input{flex:1;border:none;background:transparent;padding:.8rem 1.2rem;color:var(--ink);min-width:0;outline:none}
+.searchbar button{border:none;background:#f6c90e;color:#211c10;font-weight:800;padding:0 1.7rem;cursor:pointer;border-radius:999px;margin:3px}
+.searchbar button:hover{background:#ffd84d}
+.genderchips{display:flex;gap:.6rem;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding:1rem .1rem .6rem;scrollbar-width:none}.genderchips::-webkit-scrollbar{display:none}.gchip{flex:none}
+.gchip{display:inline-flex;align-items:center;gap:.55rem;border:1.5px solid #ecd9a8;background:#fff;color:#211c10;border-radius:999px;padding:.45rem 1.3rem .45rem .55rem;cursor:pointer;font-weight:800;font-size:1.02rem}
+[dir="rtl"] .gchip{padding:.45rem .55rem .45rem 1.3rem}
+.gchip .gic{width:34px;height:34px;border-radius:50%;background:#fdf1dc;color:#b8860b;display:grid;place-items:center;font-size:1rem}
+.gchip.active{background:#f6c90e;border-color:#f6c90e}
+.gchip.active .gic{background:#fff;color:#211c10}
+.hero{background:radial-gradient(900px 500px at 85% -10%,rgba(246,201,14,.35),transparent 60%),radial-gradient(700px 500px at -10% 110%,rgba(255,216,77,.35),transparent 55%),linear-gradient(135deg,#fff9ec,#fff3d6 55%,#ffeeb8);color:#211c10}
+.hero:before{opacity:.10}
+.eyebrow{color:#a87b00}
+.hero h1 em{color:#d9a400}
+.hero .bn{color:#211c10}
+.hero p{color:#5f5540}
+.btn{border-color:#211c10}
+.btn-gold{background:#f6c90e;color:#211c10;box-shadow:4px 4px 0 #211c10}
+.btn-gold:hover{background:#ffd84d}
+.btn-ghost{color:#211c10;background:#fff}
+.btn-ghost:hover{background:#fdf1dc}
+.hero-stats b{color:#a87b00}
+.hero-stats span{color:#756a55}
+.hero-img .arch{border-color:#e9c766;box-shadow:0 28px 60px rgba(120,90,10,.25)}
+.hero-img:before{border-color:rgba(217,164,0,.4)}
+.floatcard{background:rgba(255,255,255,.95);border-color:#f0dfba;color:#211c10}
+.floatcard small{color:#a87b00}
+.floatcard span{color:#a87b00}
+.kicker{color:#a87b00}
+.chip.active{background:#f6c90e;color:#211c10;border-color:#f6c90e}
+.card .brand{color:#a87b00}
+.badge{background:#f6c90e;color:#211c10}
+.add{background:#f6c90e;color:#211c10}
+.add:hover{background:#ffd84d}
+.add.added{background:#211c10;color:#ffd84d}
+.brandtiles button{border-color:#f0dfba;background:linear-gradient(160deg,#fff,#fdf1dc);color:#211c10}
+.brandtiles button:hover{box-shadow:0 12px 26px rgba(120,90,10,.18)}
+.brandtiles small{color:#a87b00}
+.trust b{color:#211c10}.trust span{color:#756a55}
+.faq summary{color:#211c10}
+footer{background:#fff3d6;color:#5f5540;border-top:1px solid var(--line)}
+footer h4{color:#211c10}
+footer a{color:#5f5540}
+footer a:hover{color:#a87b00}
+.foot p{color:#756a55}
+.credit{border-top-color:#f0dfba;color:#8a7c5c}
+.credit a{color:#a87b00}
+.toast{background:#211c10;color:#ffd84d;opacity:0;pointer-events:none}.toast.show{opacity:1}
+.wa{background:#1faa55}
+.bottomnav{display:none}
+@media(max-width:900px){
+  body{padding-bottom:calc(78px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .bottomnav{position:fixed;left:0;right:0;bottom:0;z-index:55;display:grid;grid-template-columns:repeat(5,1fr);background:rgba(255,255,255,.97);border-top:1px solid #f0dfba;padding:.45rem .3rem calc(.45rem + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));box-shadow:0 -8px 28px rgba(120,90,10,.12)}
+  .bottomnav a,.bottomnav button{position:relative;display:flex;flex-direction:column;align-items:center;gap:.15rem;border:none;background:none;color:#6b604a;text-decoration:none;font-size:.78rem;font-weight:700;cursor:pointer;padding:.3rem 0;border-radius:14px;min-height:52px}
+  .bottomnav svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .bottomnav .active{color:#211c10;background:#fdf1dc}
+  .bottomnav .count{position:absolute;top:0;inset-inline-end:calc(50% - 22px);background:#f6c90e;color:#211c10;border-radius:999px;min-width:19px;height:19px;display:grid;place-items:center;font-size:.7rem;font-weight:800;padding:0 .3rem}
+  .toast{bottom:calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .nav{gap:.6rem}
+  .logo b{font-size:.92rem}
+  .langbtn{padding:.45rem .7rem}
+}
+@media(max-width:520px){.headicons .hideS{display:none}.iconbtn{width:42px;height:42px;min-height:42px}.searchbar button{padding:0 1.1rem}}
+
+/* yellow marquee bar */
+.topbar{padding:0;overflow:hidden;white-space:nowrap}
+.marquee{display:flex;width:max-content;direction:ltr;animation:marq 28s linear infinite;padding:.55rem 0}
+.marquee span{display:inline-flex;align-items:center;gap:2.2rem;padding-inline-end:2.2rem;font-weight:700}
+.marquee i{font-style:normal}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+@media (prefers-reduced-motion:reduce){.marquee{animation:none}}
+.blackstrip{background:#14110a;color:#fff;border-radius:22px;padding:1.3rem 1.6rem;display:flex;gap:2rem;flex-wrap:wrap;justify-content:space-between;margin-top:1.2rem}
+.blackstrip b{color:#ffd84d;display:block;font-size:1.05rem}
+.blackstrip span{color:#e8e0c8;font-size:.9rem}
 </style></head><body>
-<div class="topbar" data-i="topbar"></div>
+<div class="topbar"><div class="marquee" id="marquee"></div></div>
 <header><div class="wrap nav">
+<div class="headicons">
+<button class="iconbtn" id="menuBtn" type="button" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<button class="iconbtn hideS" id="sortBtn" type="button" aria-label="Sort"><svg viewBox="0 0 24 24"><path d="M7 4v13M4 14l3 3 3-3M17 20V7M14 10l3-3 3 3"/></svg></button>
+</div>
 <a class="logo" href="#"><span class="logo-mark">ع</span><span><b data-i="logo1"></b><small data-i="logo2"></small></span></a>
 <nav class="navlinks"><a href="#rose" data-i="navRose"></a><a href="#shop" data-i="navShop"></a><a href="#story" data-i="navStory"></a><a href="#order" data-i="navOrder"></a></nav>
-<div style="display:flex;gap:.6rem;align-items:center"><button class="langbtn" id="langBtn" type="button">English</button>
-<button class="bagbtn" id="openBag" type="button"><span data-i="bag"></span><span id="bagCount">٠</span></button></div>
-</div></header>
+<div class="headicons">
+<button class="langbtn" id="langBtn" type="button">English</button>
+<a class="iconbtn hideS" id="accountBtn" href="https://wa.me/8801977783811" target="_blank" rel="noopener" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c1.4-3.2 4-4.6 7-4.6s5.6 1.4 7 4.6"/></svg></a>
+<button class="iconbtn" id="openBag" type="button" aria-label="Cart"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12H6.2L5 8z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg><span class="count" id="bagCount">٠</span></button>
+</div>
+</div>
+<div class="menupanel" id="menuPanel"><div class="wrap"><a href="#rose" data-i="navRose"></a><a href="#shop" data-i="navShop"></a><a href="#story" data-i="navStory"></a><a href="#order" data-i="navOrder"></a><a href="#faq" data-i="faqTitle"></a></div></div>
+<div class="wrap">
+<form class="searchbar" id="topSearchForm"><input id="topSearch" type="search"><button type="submit" data-i="searchBtn"></button></form>
+<div class="genderchips" id="genderChips"></div>
+</div>
+</header>
 <div class="hero"><div class="wrap hero-grid"><div>
 <div class="eyebrow" data-i="eyebrow"></div><h1 data-i="h1"></h1><div class="bn" data-i="subtitle"></div><p data-i="heroP"></p>
 <div class="cta"><a class="btn btn-gold" href="#shop" data-i="ctaShop"></a><a class="btn btn-ghost" id="waHero" target="_blank" rel="noopener" data-i="ctaWa"></a></div>
@@ -206,6 +314,12 @@ footer a:hover{color:var(--gold2)}
 <div><b data-i="trust2t"></b><span data-i="trust2"></span></div>
 <div><b data-i="trust3t"></b><span data-i="trust3"></span></div>
 <div><b data-i="trust4t"></b><span data-i="trust4"></span></div>
+</div></div>
+<div class="wrap"><div class="blackstrip">
+<div><b data-i="bs1t"></b><span data-i="bs1"></span></div>
+<div><b data-i="bs2t"></b><span data-i="bs2"></span></div>
+<div><b data-i="bs3t"></b><span data-i="bs3"></span></div>
+<div><b data-i="bs4t"></b><span data-i="bs4"></span></div>
 </div></div>
 <section id="rose"><div class="wrap"><div class="sec-head"><div><div class="kicker" data-i="roseKicker"></div><h2 data-i="roseTitle"></h2></div><p data-i="roseP"></p></div>
 <div class="trio" id="trio"></div></div></section>
@@ -232,6 +346,13 @@ footer a:hover{color:var(--gold2)}
 <div><h4 data-i="contactT"></h4><a href="https://wa.me/8801977783811" target="_blank" rel="noopener" id="waContact"></a><a href="tel:+8801977783811" id="callContact"></a><a href="#rose" data-i="navRose"></a><a href="#order" data-i="howOrder"></a></div>
 </div><div class="credit"><span id="credit"></span> · <span data-i="developed"></span> <a href="https://www.facebook.com/profile.php?id=100012398738832" target="_blank" rel="noopener" data-i="developer"></a></div>
 </div></footer>
+<nav class="bottomnav" id="bottomNav">
+<a href="#" class="active"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1z"/></svg><span data-i="navHome"></span></a>
+<a href="#shop"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12H6.2L5 8z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg><span data-i="navShopShort"></span></a>
+<button type="button" id="bottomSearch"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg><span data-i="searchBtn"></span></button>
+<a href="https://wa.me/8801977783811" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c1.4-3.2 4-4.6 7-4.6s5.6 1.4 7 4.6"/></svg><span data-i="navAccount"></span></a>
+<button type="button" id="bottomCart"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/><path d="M3 4h2l2.4 11h10.4l2-8H7"/></svg><span data-i="navCart"></span><span class="count" id="bagCount2">٠</span></button>
+</nav>
 <div class="overlay" id="overlay"></div>
 <aside class="drawer" id="drawer"><header><h3 data-i="yourBag"></h3><button class="x" id="closeBag" type="button">✕</button></header>
 <div class="items" id="items"></div><footer><div class="total"><span data-i="totalT"></span><span id="total">—</span></div>
@@ -359,8 +480,8 @@ footer a:hover{color:var(--gold2)}
 <script>
 var WA="8801977783811", lang=localStorage.getItem("lang")||"ar";
 var T={
-ar:{dir:"rtl",title:"Rose Perfume — عطور عُمان الملكية",topbar:"عطور عُمان الأصلية · للطلب عبر واتساب: ٠١٩٧٧-٧٨٣٨١١",logo1:"Rose",logo2:"Perfume",navRose:"مجموعة الورد",navShop:"كل المنتجات",navStory:"حكاية عُمان",navOrder:"الطلب",bag:"الحقيبة",eyebrow:"عُمان · مسقط · عطور فاخرة",h1:"Rose Perfume",subtitle:"عطور عُمان الملكية، الآن بين يديك",heroP:"عطور أصلية من أمواج وعُمان لاكشري وأزها وأجمل في مكان واحد. لبان ظفار وورد الجبل الأخضر والعود الخالص — في كل زجاجة تراث عُمان.",ctaShop:"تصفح المجموعة",ctaWa:"اطلب عبر واتساب",stat1:"علامات عالمية",stat2:"منتجاً مختاراً",stat3:"بداية رحلة أمواج",popular:"الأكثر شعبية",guidanceName:"أمواج غايدنس",roseKicker:"مجموعة الورد",roseTitle:"ثلاثة وجوه للورد",roseP:"لمن يعشقون عبير الورد، مجموعتنا الخاصة — من المسك الخفيف إلى العطر الملكي العميق.",shopKicker:"المجموعة",shopTitle:"كل المنتجات",shopP:"أضف عطرك المفضل إلى الحقيبة، ثم أرسل طلبك عبر واتساب بنقرة واحدة.",searchPh:"ابحث عن منتج… مثل: غايدنس، عود، ورد",sortF:"الأكثر شعبية",sortL:"السعر: من الأقل",sortH:"السعر: من الأعلى",note:"الأسعار هي أسعار المتاجر الرسمية للعلامات (حتى ١٧ ديسمبر ٢٠٢٦). يُؤكَّد السعر النهائي مع التوصيل إلى بنغلاديش عند الطلب عبر واتساب.",storyKicker:"من عُمان",storyTitle:"عُمان — عاصمة العطور",storyP:"في عام ١٩٨٣ بدأت أمواج رحلتها في مسقط برغبة السلطان قابوس، وتُلقَّب بـ«هدية الملوك». وحملت دور عُمانية مثل عُمان لاكشري وأزها هذا التراث — حيث خلف كل عبير حكاية لبان ظفار وورد الجبال.",ing1t:"اللبان",ing1:"لبان ظفار الشهير — روح العطر العُماني",ing2t:"ورد الجبال",ing2:"ورد الجبل الأخضر — حلو وملكي",ing3t:"العود الخالص",ing3:"عبير العود العميق الدافئ طويل البقاء",orderKicker:"طريقة الطلب",orderTitle:"الطلب سهل جداً",s1t:"اختر",s1:"اختر عطرك المفضل من المجموعة واضغط «أضف إلى الحقيبة».",s2t:"أرسل عبر واتساب",s2:"افتح الحقيبة واضغط «أرسل الطلب عبر واتساب» لتصلنا قائمة طلبك مباشرة.",s3t:"أكّد",s3:"نؤكد لك السعر والتوصيل إن شاء الله. ولأي سؤال راسلنا مباشرة.",footName:"Rose Perfume",footP:"مجموعتنا الصغيرة من منتجات أفضل دور العطور في عُمان — أمواج وعُمان لاكشري وأزها وأجمل.",brandsT:"العلامات",contactT:"تواصل معنا",howOrder:"كيف تطلب",developed:"تصميم وتطوير",developer:"عبد الرحيم",yourBag:"حقيبتك",totalT:"المجموع (سعر المتجر الرسمي)",sendOrder:"أرسل الطلب عبر واتساب",all:"الكل",rose:"الورد",add:"أضف إلى الحقيبة",inBag:"✓ في الحقيبة",addMore:"أضف المزيد",official:"سعر المتجر الرسمي",askPrice:"راسلنا لمعرفة السعر",empty:"عذراً، لم نجد منتجاً بهذا البحث. جرّب اسماً آخر.",bagEmpty:"الحقيبة فارغة بعد.<br>أضف عطرك المفضل.",added:"أُضيف إلى الحقيبة ✓",waMsg:"السلام عليكم، أريد الطلب من Rose Perfume:",waTotal:"المجموع (سعر المتجر الرسمي):",waEnd:"أخبروني بالسعر النهائي مع التوصيل إن شاء الله.",waHero:"السلام عليكم، أريد الاستفسار عن عطور Rose Perfume.",waContact:"واتساب: ٠١٩٧٧-٧٨٣٨١١",callContact:"اتصل: ٠١٩٧٧-٧٨٣٨١١",credit:"© ٢٠٢٦ Rose Perfume",trust1t:"١٠٠٪ أصلي",trust1:"علامات عُمانية موثوقة فقط",trust2t:"اطلب عبر واتساب",trust2:"نرد عليك ونؤكد طلبك مباشرة",trust3t:"اختر بنوتتك",trust3:"ورد، عود، مسك أو لبان",trust4t:"٤٠ منتجاً",trust4:"من أربع دور عطور فاخرة",faqKicker:"قبل الطلب",faqTitle:"أسئلة شائعة",fq1:"هل العطور أصلية؟",fa1:"نعم، منتجاتنا من دور العطور العُمانية المعروفة — أمواج وعُمان لاكشري وأزها وأجمل.",fq2:"كيف أطلب؟",fa2:"أضف عطرك إلى الحقيبة ثم أرسل الطلب عبر واتساب، ونؤكد لك السعر والتوصيل إن شاء الله.",fq3:"كيف أختار عطري؟",fa3:"استخدم فلاتر النوتات — الورد للرقة، والعود للعمق، والمسك للنظافة — أو راسلنا عبر واتساب وسنساعدك.",fq4:"كم يدوم العطر؟",fa4:"يختلف حسب التركيز والجلد؛ العطور المركزة والزيوت العطرية تدوم عادة طوال اليوم.",oud:"العود",musk:"المسك",productsWord:"منتجاً",cur:{OMR:"ر.ع.",USD:"دولار",AED:"درهم"}},
-en:{dir:"ltr",title:"Rose Perfume — Royal Omani Attar & Perfume",topbar:"Original Omani attar & perfume · Order on WhatsApp: 01977-783811",logo1:"ROSE",logo2:"PERFUME",navRose:"Rose Collection",navShop:"All Products",navStory:"Story of Oman",navOrder:"Order",bag:"Bag",eyebrow:"Oman · Muscat · Luxury Attar",h1:"Rose Perfume",subtitle:"Royal Omani attar, now within your reach",heroP:"Original attar and perfume from Amouage, Oman Luxury, Azha and Ajmal in one place. Dhofar frankincense, Jebel Akhdar rose and pure oud — Oman's heritage in every bottle.",ctaShop:"View Collection",ctaWa:"Order on WhatsApp",stat1:"World-class brands",stat2:"Selected products",stat3:"Amouage journey began",popular:"Most Popular",guidanceName:"Amouage Guidance",roseKicker:"Rose Collection",roseTitle:"Three Faces of Rose",roseP:"For lovers of rose, our special collection — from light musk to deep royal attar.",shopKicker:"The Collection",shopTitle:"All Products",shopP:"Add your favourite attar to the bag, then send your order on WhatsApp in one click.",searchPh:"Search products… e.g. Guidance, oud, rose",sortF:"Most popular",sortL:"Price: low to high",sortH:"Price: high to low",note:"Prices are the brands' official store prices (as of 17 December 2026). Final price with delivery to Bangladesh is confirmed on WhatsApp when ordering.",storyKicker:"From Oman",storyTitle:"Oman — Capital of Attar",storyP:"In 1983 Amouage began in Muscat at Sultan Qaboos's wish, called the 'Gift of Kings'. Omani houses like Oman Luxury and Azha carry that heritage — behind every scent, Dhofar frankincense and mountain rose.",ing1t:"Frankincense",ing1:"Famous Dhofar frankincense — soul of Omani attar",ing2t:"Mountain Rose",ing2:"Jebel Akhdar rock rose — sweet and royal",ing3t:"Pure Oud",ing3:"Deep, warm, long-lasting agarwood scent",orderKicker:"How to Order",orderTitle:"Ordering Is Easy",s1t:"Choose",s1:"Pick your favourite attar and click 'Add to Bag'.",s2t:"Send on WhatsApp",s2:"Open the bag and tap 'Send Order on WhatsApp' — your list reaches us directly.",s3t:"Confirm",s3:"We confirm price and delivery, InshaAllah. Message us with any question.",footName:"Rose Perfume",footP:"Our small collection of original products from Oman's best attar houses — Amouage, Oman Luxury, Azha and Ajmal.",brandsT:"Brands",contactT:"Contact",howOrder:"How to Order",developed:"Design & Developed by",developer:"Abdur Rahim",yourBag:"Your Bag",totalT:"Total (official store price)",sendOrder:"Send Order on WhatsApp",all:"All",rose:"Rose",add:"Add to Bag",inBag:"✓ In Bag",addMore:"Add More",official:"Official store price",askPrice:"Message for price",empty:"Sorry, no product found. Try another name.",bagEmpty:"Your bag is empty.<br>Add your favourite attar.",added:"added to bag ✓",waMsg:"Assalamu alaikum, I want to order from Rose Perfume:",waTotal:"Total (official store price):",waEnd:"Please confirm final price with delivery, InshaAllah.",waHero:"Assalamu alaikum, I want to ask about Rose Perfume attar.",waContact:"WhatsApp: 01977-783811",callContact:"Call: 01977-783811",credit:"© 2026 Rose Perfume",trust1t:"100% Original",trust1:"Trusted Omani houses only",trust2t:"Order on WhatsApp",trust2:"We reply and confirm directly",trust3t:"Pick Your Note",trust3:"Rose, oud, musk or frankincense",trust4t:"40 Products",trust4:"From four luxury perfume houses",faqKicker:"Before You Order",faqTitle:"Questions",fq1:"Are the perfumes original?",fa1:"Yes — our products are from well-known Omani perfume houses: Amouage, Oman Luxury, Azha and Ajmal.",fq2:"How do I order?",fa2:"Add your scent to the bag, send the order on WhatsApp, and we confirm price and delivery, InshaAllah.",fq3:"How do I choose my scent?",fa3:"Use the note filters — rose for softness, oud for depth, musk for cleanliness — or message us on WhatsApp and we will help.",fq4:"How long does the scent last?",fa4:"It depends on concentration and skin; concentrated attars and perfume oils usually last all day.",oud:"Oud",musk:"Musk",productsWord:"products",cur:{OMR:"OMR",USD:"USD",AED:"AED"}}
+ar:{dir:"rtl",title:"Rose Perfume — عطور عُمان الملكية",topbar:"عطور عُمان الأصلية · للطلب عبر واتساب: ٠١٩٧٧-٧٨٣٨١١",logo1:"Rose",logo2:"Perfume",navRose:"مجموعة الورد",navShop:"كل المنتجات",navStory:"حكاية عُمان",navOrder:"الطلب",bag:"الحقيبة",eyebrow:"عُمان · مسقط · عطور فاخرة",h1:"Rose Perfume",subtitle:"عطور عُمان الملكية، الآن بين يديك",heroP:"عطور أصلية من أمواج وعُمان لاكشري وأزها وأجمل في مكان واحد. لبان ظفار وورد الجبل الأخضر والعود الخالص — في كل زجاجة تراث عُمان.",ctaShop:"تصفح المجموعة",ctaWa:"اطلب عبر واتساب",stat1:"علامات عالمية",stat2:"منتجاً مختاراً",stat3:"بداية رحلة أمواج",popular:"الأكثر شعبية",guidanceName:"أمواج غايدنس",roseKicker:"مجموعة الورد",roseTitle:"ثلاثة وجوه للورد",roseP:"لمن يعشقون عبير الورد، مجموعتنا الخاصة — من المسك الخفيف إلى العطر الملكي العميق.",shopKicker:"المجموعة",shopTitle:"كل المنتجات",shopP:"أضف عطرك المفضل إلى الحقيبة، ثم أرسل طلبك عبر واتساب بنقرة واحدة.",searchPh:"ابحث عن منتج… مثل: غايدنس، عود، ورد",sortF:"الأكثر شعبية",sortL:"السعر: من الأقل",sortH:"السعر: من الأعلى",note:"الأسعار هي أسعار المتاجر الرسمية للعلامات (حتى ١٧ ديسمبر ٢٠٢٦). يُؤكَّد السعر النهائي مع التوصيل إلى بنغلاديش عند الطلب عبر واتساب.",storyKicker:"من عُمان",storyTitle:"عُمان — عاصمة العطور",storyP:"في عام ١٩٨٣ بدأت أمواج رحلتها في مسقط برغبة السلطان قابوس، وتُلقَّب بـ«هدية الملوك». وحملت دور عُمانية مثل عُمان لاكشري وأزها هذا التراث — حيث خلف كل عبير حكاية لبان ظفار وورد الجبال.",ing1t:"اللبان",ing1:"لبان ظفار الشهير — روح العطر العُماني",ing2t:"ورد الجبال",ing2:"ورد الجبل الأخضر — حلو وملكي",ing3t:"العود الخالص",ing3:"عبير العود العميق الدافئ طويل البقاء",orderKicker:"طريقة الطلب",orderTitle:"الطلب سهل جداً",s1t:"اختر",s1:"اختر عطرك المفضل من المجموعة واضغط «أضف إلى الحقيبة».",s2t:"أرسل عبر واتساب",s2:"افتح الحقيبة واضغط «أرسل الطلب عبر واتساب» لتصلنا قائمة طلبك مباشرة.",s3t:"أكّد",s3:"نؤكد لك السعر والتوصيل إن شاء الله. ولأي سؤال راسلنا مباشرة.",footName:"Rose Perfume",footP:"مجموعتنا الصغيرة من منتجات أفضل دور العطور في عُمان — أمواج وعُمان لاكشري وأزها وأجمل.",brandsT:"العلامات",contactT:"تواصل معنا",howOrder:"كيف تطلب",developed:"تصميم وتطوير",developer:"عبد الرحيم",yourBag:"حقيبتك",totalT:"المجموع (سعر المتجر الرسمي)",sendOrder:"أرسل الطلب عبر واتساب",all:"الكل",rose:"الورد",add:"أضف إلى الحقيبة",inBag:"✓ في الحقيبة",addMore:"أضف المزيد",official:"سعر المتجر الرسمي",askPrice:"راسلنا لمعرفة السعر",empty:"عذراً، لم نجد منتجاً بهذا البحث. جرّب اسماً آخر.",bagEmpty:"الحقيبة فارغة بعد.<br>أضف عطرك المفضل.",added:"أُضيف إلى الحقيبة ✓",waMsg:"السلام عليكم، أريد الطلب من Rose Perfume:",waTotal:"المجموع (سعر المتجر الرسمي):",waEnd:"أخبروني بالسعر النهائي مع التوصيل إن شاء الله.",waHero:"السلام عليكم، أريد الاستفسار عن عطور Rose Perfume.",waContact:"واتساب: ٠١٩٧٧-٧٨٣٨١١",callContact:"اتصل: ٠١٩٧٧-٧٨٣٨١١",credit:"© ٢٠٢٦ Rose Perfume",trust1t:"١٠٠٪ أصلي",trust1:"علامات عُمانية موثوقة فقط",trust2t:"اطلب عبر واتساب",trust2:"نرد عليك ونؤكد طلبك مباشرة",trust3t:"اختر بنوتتك",trust3:"ورد، عود، مسك أو لبان",trust4t:"٤٠ منتجاً",trust4:"من أربع دور عطور فاخرة",faqKicker:"قبل الطلب",faqTitle:"أسئلة شائعة",fq1:"هل العطور أصلية؟",fa1:"نعم، منتجاتنا من دور العطور العُمانية المعروفة — أمواج وعُمان لاكشري وأزها وأجمل.",fq2:"كيف أطلب؟",fa2:"أضف عطرك إلى الحقيبة ثم أرسل الطلب عبر واتساب، ونؤكد لك السعر والتوصيل إن شاء الله.",fq3:"كيف أختار عطري؟",fa3:"استخدم فلاتر النوتات — الورد للرقة، والعود للعمق، والمسك للنظافة — أو راسلنا عبر واتساب وسنساعدك.",fq4:"كم يدوم العطر؟",fa4:"يختلف حسب التركيز والجلد؛ العطور المركزة والزيوت العطرية تدوم عادة طوال اليوم.",oud:"العود",musk:"المسك",productsWord:"منتجاً",searchBtn:"بحث",men:"رجالي",women:"نسائي",unisex:"للجنسين",allG:"الكل",navHome:"الرئيسية",navShopShort:"المتجر",navAccount:"الحساب",navCart:"السلة",marquee:["١٠٠٪ عطور أصلية","اطلب أكثر… توصيل أقل وهدايا أكثر","الدفع عند الاستلام","للطلب عبر واتساب: <bdi>٠١٩٧٧-٧٨٣٨١١</bdi>"],bs1t:"الدفع عند الاستلام",bs1:"ادفع عند وصول طلبك",bs2t:"اطلب أكثر",bs2:"توصيل أقل وهدايا أكثر",bs3t:"١٠٠٪ أصلي",bs3:"علامات موثوقة فقط",bs4t:"اطلب عبر واتساب",bs4:"نرد ونؤكد طلبك مباشرة",cur:{OMR:"ر.ع.",USD:"دولار",AED:"درهم"}},
+en:{dir:"ltr",title:"Rose Perfume — Royal Omani Attar & Perfume",topbar:"Original Omani attar & perfume · Order on WhatsApp: 01977-783811",logo1:"ROSE",logo2:"PERFUME",navRose:"Rose Collection",navShop:"All Products",navStory:"Story of Oman",navOrder:"Order",bag:"Bag",eyebrow:"Oman · Muscat · Luxury Attar",h1:"Rose Perfume",subtitle:"Royal Omani attar, now within your reach",heroP:"Original attar and perfume from Amouage, Oman Luxury, Azha and Ajmal in one place. Dhofar frankincense, Jebel Akhdar rose and pure oud — Oman's heritage in every bottle.",ctaShop:"View Collection",ctaWa:"Order on WhatsApp",stat1:"World-class brands",stat2:"Selected products",stat3:"Amouage journey began",popular:"Most Popular",guidanceName:"Amouage Guidance",roseKicker:"Rose Collection",roseTitle:"Three Faces of Rose",roseP:"For lovers of rose, our special collection — from light musk to deep royal attar.",shopKicker:"The Collection",shopTitle:"All Products",shopP:"Add your favourite attar to the bag, then send your order on WhatsApp in one click.",searchPh:"Search products… e.g. Guidance, oud, rose",sortF:"Most popular",sortL:"Price: low to high",sortH:"Price: high to low",note:"Prices are the brands' official store prices (as of 17 December 2026). Final price with delivery to Bangladesh is confirmed on WhatsApp when ordering.",storyKicker:"From Oman",storyTitle:"Oman — Capital of Attar",storyP:"In 1983 Amouage began in Muscat at Sultan Qaboos's wish, called the 'Gift of Kings'. Omani houses like Oman Luxury and Azha carry that heritage — behind every scent, Dhofar frankincense and mountain rose.",ing1t:"Frankincense",ing1:"Famous Dhofar frankincense — soul of Omani attar",ing2t:"Mountain Rose",ing2:"Jebel Akhdar rock rose — sweet and royal",ing3t:"Pure Oud",ing3:"Deep, warm, long-lasting agarwood scent",orderKicker:"How to Order",orderTitle:"Ordering Is Easy",s1t:"Choose",s1:"Pick your favourite attar and click 'Add to Bag'.",s2t:"Send on WhatsApp",s2:"Open the bag and tap 'Send Order on WhatsApp' — your list reaches us directly.",s3t:"Confirm",s3:"We confirm price and delivery, InshaAllah. Message us with any question.",footName:"Rose Perfume",footP:"Our small collection of original products from Oman's best attar houses — Amouage, Oman Luxury, Azha and Ajmal.",brandsT:"Brands",contactT:"Contact",howOrder:"How to Order",developed:"Design & Developed by",developer:"Abdur Rahim",yourBag:"Your Bag",totalT:"Total (official store price)",sendOrder:"Send Order on WhatsApp",all:"All",rose:"Rose",add:"Add to Bag",inBag:"✓ In Bag",addMore:"Add More",official:"Official store price",askPrice:"Message for price",empty:"Sorry, no product found. Try another name.",bagEmpty:"Your bag is empty.<br>Add your favourite attar.",added:"added to bag ✓",waMsg:"Assalamu alaikum, I want to order from Rose Perfume:",waTotal:"Total (official store price):",waEnd:"Please confirm final price with delivery, InshaAllah.",waHero:"Assalamu alaikum, I want to ask about Rose Perfume attar.",waContact:"WhatsApp: 01977-783811",callContact:"Call: 01977-783811",credit:"© 2026 Rose Perfume",trust1t:"100% Original",trust1:"Trusted Omani houses only",trust2t:"Order on WhatsApp",trust2:"We reply and confirm directly",trust3t:"Pick Your Note",trust3:"Rose, oud, musk or frankincense",trust4t:"40 Products",trust4:"From four luxury perfume houses",faqKicker:"Before You Order",faqTitle:"Questions",fq1:"Are the perfumes original?",fa1:"Yes — our products are from well-known Omani perfume houses: Amouage, Oman Luxury, Azha and Ajmal.",fq2:"How do I order?",fa2:"Add your scent to the bag, send the order on WhatsApp, and we confirm price and delivery, InshaAllah.",fq3:"How do I choose my scent?",fa3:"Use the note filters — rose for softness, oud for depth, musk for cleanliness — or message us on WhatsApp and we will help.",fq4:"How long does the scent last?",fa4:"It depends on concentration and skin; concentrated attars and perfume oils usually last all day.",oud:"Oud",musk:"Musk",productsWord:"products",searchBtn:"Search",men:"Men",women:"Women",unisex:"Unisex",allG:"All",navHome:"Home",navShopShort:"Shop",navAccount:"Account",navCart:"Cart",marquee:["100% Original Fragrances","Order more… less shipping, more gifts","Cash on delivery","Order on WhatsApp: 01977-783811"],bs1t:"Cash on delivery",bs1:"Pay when it arrives",bs2t:"Order more",bs2:"Less shipping, more gifts",bs3t:"100% Original",bs3:"Authentic brands only",bs4t:"Order on WhatsApp",bs4:"We reply and confirm directly",cur:{OMR:"OMR",USD:"USD",AED:"AED"}}
 };
 var BRANDS={Amouage:{ar:"أمواج",en:"Amouage"},"Oman Luxury":{ar:"عُمان لاكشري",en:"Oman Luxury"},Azha:{ar:"أزها",en:"Azha"},Ajmal:{ar:"أجمل",en:"Ajmal"}};
 var P=[
@@ -405,7 +526,8 @@ var P=[
 {id:"shadow",brand:"Ajmal",img:"assets/ajmal-shadow.jpg",price:null,cur:"",url:"https://gracebasket.com/en/perfumes/317-ajmal-shadow-for-him-edp-75ml-woody-perfume-for-men.html",remote:"https://gracebasket.com/387-large_default/ajmal-shadow-for-him-edp-75ml-woody-perfume-for-men.jpg",tags:[],ar:{name:"شادو",size:"عطر مركز",badge:"",notes:"توابل وأخشاب عميقة بحضور رجالي واثق."},en:{name:"Shadow",size:"Concentrated Perfume",badge:"",notes:"Spicy deep woods with a confident masculine presence."}},
 {id:"oudh-rose",brand:"Ajmal",img:"assets/ajmal-oudh-rose.jpg",price:null,cur:"",url:"https://en-ae.ajmal.com/oudh-rose",remote:"https://en-ae.ajmal.com/_next/image?url=https%3A%2F%2Fen-ae.ajmal.com%2Fmedia%2Fcatalog%2Fproduct%2Fcache%2F7db5978f8213027e9a230423563b06cd%2Fy%2Fe%2Fyellow_orange_bot_1.png&w=960&q=75",tags:["rose","ورد","oud","عود","musk","مسك"],ar:{name:"عود وورد",size:"عطر مركز",badge:"",notes:"ورد رقيق يلتقي بالعود الغني وقاعدة مسكية ناعمة."},en:{name:"Oudh & Rose",size:"Concentrated Perfume",badge:"",notes:"Delicate rose meeting rich oud over a soft musky base."}}
 ];
-var state={brand:"all",q:"",sort:"featured",bag:{}};
+var GENDER={men:["interlude","reflection","jubilation-xxv-man","dia-man","epic-man","lyric-man","memoir-man","honour-man","journey-man","beach-hut-man","bracken-man","aristocrat","shadow","evoke-gold"],women:["guidance","rose-gold","musk-rose","wisal","raindrops","al-hob","musk-silk"]};
+var state={brand:"all",gender:"all",q:"",sort:"featured",bag:{}};
 function t(){return T[lang]} function num(n){n=String(n);return lang==="ar"?n.replace(/[0-9]/g,function(d){return "٠١٢٣٤٥٦٧٨٩"[d]}).replace(".", "٫"):n}
 function priceText(p){return p.price==null?t().askPrice:t().cur[p.cur]+" "+num(p.price.toFixed(p.price%1?2:0))}
 function brandName(b){return BRANDS[b][lang]}
@@ -415,6 +537,12 @@ function applyLang(){
  document.querySelectorAll("[data-num]").forEach(function(e){e.textContent=num(e.dataset.num)});
  document.getElementById("langBtn").textContent=lang==="ar"?"English":"العربية";
  document.getElementById("search").placeholder=t().searchPh;
+ document.getElementById("topSearch").placeholder=t().searchPh;
+ var mq=t().marquee.map(function(m){return "<span><i>◆</i>"+m+"</span>"}).join("");
+ document.getElementById("marquee").innerHTML=mq+mq;
+ var gicons={all:"✦",men:"★",women:"♥",unisex:"✧"};
+ document.getElementById("genderChips").innerHTML=[["all",t().allG],["men",t().men],["women",t().women],["unisex",t().unisex]].map(function(g){return '<button type="button" class="gchip'+(state.gender===g[0]?" active":"")+'" data-gender="'+g[0]+'"><span class="gic">'+gicons[g[0]]+'</span>'+g[1]+'</button>'}).join("");
+ document.querySelectorAll("[data-gender]").forEach(function(b){b.onclick=function(){state.gender=b.dataset.gender;applyLang();document.getElementById("shop").scrollIntoView({behavior:"smooth"})}});
  document.getElementById("sort").innerHTML='<option value="featured">'+t().sortF+'</option><option value="low">'+t().sortL+'</option><option value="high">'+t().sortH+'</option>';
  document.getElementById("sort").value=state.sort;
  document.getElementById("waHero").href="https://wa.me/"+WA+"?text="+encodeURIComponent(t().waHero);
@@ -438,7 +566,8 @@ function renderChips(){var bs=[["all",t().all],["Amouage",brandName("Amouage")],
  chipsEl.innerHTML=bs.map(function(b){return '<button type="button" class="chip'+(state.brand===b[0]?" active":"")+'" data-brand="'+b[0]+'">'+b[1]+'</button>'}).join("");
  chipsEl.querySelectorAll(".chip").forEach(function(c){c.onclick=function(){state.brand=c.dataset.brand;render()}})}
 function visible(){var list=P.filter(function(p){var okB=state.brand==="all"||p.brand===state.brand||((state.brand==="rose"||state.brand==="oud"||state.brand==="musk")&&p.tags.indexOf(state.brand)>-1);
- var q=state.q.trim().toLowerCase();var okQ=!q||(p.en.name+" "+p.ar.name+" "+p.brand+" "+brandName(p.brand)+" "+p.en.notes+" "+p.ar.notes+" "+p.tags.join(" ")).toLowerCase().indexOf(q)>-1;return okB&&okQ});
+ var okG=state.gender==="all"||(state.gender==="unisex"?GENDER.men.indexOf(p.id)<0&&GENDER.women.indexOf(p.id)<0:GENDER[state.gender].indexOf(p.id)>-1);
+ var q=state.q.trim().toLowerCase();var okQ=!q||(p.en.name+" "+p.ar.name+" "+p.brand+" "+brandName(p.brand)+" "+p.en.notes+" "+p.ar.notes+" "+p.tags.join(" ")).toLowerCase().indexOf(q)>-1;return okB&&okG&&okQ});
  if(state.sort==="low")list.sort(function(a,b){return (a.price==null?1e9:a.price)-(b.price==null?1e9:b.price)});
  if(state.sort==="high")list.sort(function(a,b){return (b.price==null?-1:b.price)-(a.price==null?-1:a.price)});return list}
 function render(){renderChips();var list=visible();
@@ -458,7 +587,7 @@ function toast(m){var e=document.getElementById("toast");e.textContent=m;e.class
 function addToBag(id){state.bag[id]=(state.bag[id]||0)+1;var p=P.filter(function(x){return x.id===id})[0];toast(brandName(p.brand)+" "+p[lang].name+" "+t().added);render()}
 function bagItems(){return Object.keys(state.bag).map(function(id){return{p:P.filter(function(x){return x.id===id})[0],qty:state.bag[id]}})}
 function renderBag(){var items=bagItems(),count=items.reduce(function(s,i){return s+i.qty},0);
- document.getElementById("bagCount").textContent=num(count);var box=document.getElementById("items");
+ document.getElementById("bagCount").textContent=num(count);document.getElementById("bagCount2").textContent=num(count);var box=document.getElementById("items");
  box.innerHTML=items.length?items.map(function(i){return '<div class="item"><img src="'+i.p.img+'" alt=""><div><b>'+brandName(i.p.brand)+" "+i.p[lang].name+'</b><small>'+i.p[lang].size+" · "+priceText(i.p)+'</small></div><div class="qty"><button type="button" data-dec="'+i.p.id+'">−</button><span>'+num(i.qty)+'</span><button type="button" data-inc="'+i.p.id+'">+</button></div></div>'}).join("")
  :'<p style="color:var(--muted);text-align:center;padding:2rem 0">'+t().bagEmpty+'</p>';
  box.querySelectorAll("[data-inc]").forEach(function(b){b.onclick=function(){state.bag[b.dataset.inc]++;render()}});
@@ -476,6 +605,14 @@ document.getElementById("closeBag").onclick=function(){setBag(false)};overlay.on
 document.getElementById("search").oninput=function(e){state.q=e.target.value;render()};
 document.getElementById("sort").onchange=function(e){state.sort=e.target.value;render()};
 document.getElementById("langBtn").onclick=function(){lang=lang==="ar"?"en":"ar";localStorage.setItem("lang",lang);applyLang()};
+document.getElementById("menuBtn").onclick=function(){document.getElementById("menuPanel").classList.toggle("open")};
+document.querySelectorAll("#menuPanel a").forEach(function(a){a.onclick=function(){document.getElementById("menuPanel").classList.remove("open")}});
+document.getElementById("sortBtn").onclick=function(){document.getElementById("shop").scrollIntoView({behavior:"smooth"});document.getElementById("sort").focus()};
+document.getElementById("bottomCart").onclick=function(){setBag(true)};
+document.getElementById("bottomSearch").onclick=function(){window.scrollTo({top:0,behavior:"smooth"});setTimeout(function(){document.getElementById("topSearch").focus()},350)};
+document.getElementById("topSearch").oninput=function(e){state.q=e.target.value;document.getElementById("search").value=e.target.value;render()};
+document.getElementById("topSearchForm").onsubmit=function(e){e.preventDefault();document.getElementById("shop").scrollIntoView({behavior:"smooth"})};
+document.getElementById("search").addEventListener("input",function(e){document.getElementById("topSearch").value=e.target.value});
 applyLang();
 </script>
 </body></html>
